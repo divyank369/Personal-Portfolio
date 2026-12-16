@@ -1,33 +1,11 @@
-# 💼 Personal Portfolio
+# Divyank Singh | Developer Portfolio
 
-A sleek and responsive personal developer portfolio website built using **HTML, CSS, and JavaScript**, featuring scroll animations, dark mode, glassmorphism, and modern UI elements.
+A static portfolio for a full-stack and AI application developer. The site features SigmaGPT, Wanderlust, StockBroker, and CryptoPulse, along with experience, education, certifications, and contact links.
 
+## Run locally
 
-## 🛠️ Tech Stack
-##https://divyank348.netlify.app/
+Open `index.html` in a browser, or serve the repository root with `python3 -m http.server 8000`. The site uses HTML, CSS, and a small JavaScript file for the theme switch.
 
-- HTML5
-- CSS3 (Custom CSS with AOS Animation)
-- JavaScript (Basic Interactivity)
-- AOS (Animate On Scroll)
-- Responsive Web Design
-- GitHub Pages for hosting
+## Deploy
 
----
-
-## ✨ Features
-
-- Dark Mode & Light Mode toggle
-- Smooth scroll animations using AOS
-- Fully responsive layout for all devices
-- Custom CSS styling
-- Portfolio showcase section
-- Contact form integration
-- Education, Projects, and Achievements sections
-- Stylish horizontal dividers between sections
-- Social media links and animated buttons
-
----
-
-## 📁 Folder Structure
-
+Use the repository root as the publish directory. No build command is required.
