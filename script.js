@@ -24,7 +24,7 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 // This lets their startup happen while the visitor is browsing the projects.
 const demoWarmupUrls = [
   "https://sigmagpt-backend-dec06.onrender.com/health",
-  "https://sigmagpt-web.onrender.com/",
+  "https://sigmagpt-web-du8i.onrender.com/",
   "https://wanderlust-a28k.onrender.com/"
 ];
 const warmedDemos = new Set();
