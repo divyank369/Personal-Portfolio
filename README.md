@@ -1,5 +1,7 @@
 # Divyank Singh | Developer Portfolio
 
+#Live Demo - https://lighthearted-sawine-8a9d7c.netlify.app/
+
 A static portfolio for a full-stack and AI application developer. The site features SigmaGPT, Wanderlust, StockBroker, and CryptoPulse, along with experience, education, certifications, and contact links.
 
 ## Run locally
