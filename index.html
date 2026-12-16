@@ -1,187 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Divyank Singh, a Mumbai-based full-stack and AI application developer. Explore SigmaGPT, Wanderlust, experience, and certifications.">
+<title>Divyank Singh | Full-Stack & AI Application Developer</title>
+<script>
+try {
+  if (localStorage.getItem('portfolio-theme') === 'light') {
+    document.documentElement.dataset.theme = 'light';
+  }
+} catch {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="theme.js" defer></script>
 </head>
-
-<body>
-
-    <!-- Navbar -->
-    <nav>
-        <div class="logo">MyPortfolio</div>
-        <ul>
-            <li><a href="#home" class="active">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-
-        </ul>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content" data-aos="fade-right">
-            <h1>I'm a <br><span>Full Stack<br>Software Developer</span></h1>
-            <button class="btn-gradient">Previous Projects</button>
-        </div>
-    </section>
-    <div class="section-divider"></div>
-    <!-- About Me Section -->
-    <section id="about" class="about">
-        <div class="about-container" data-aos="fade-up">
-            <div class="about-text">
-                <h2>About Me</h2>
-                <p>
-                    I'm a passionate Web Developer currently pursuing my B.Tech in Computer Science. I love crafting
-                    modern websites with clean UI, animations, and smooth UX.
-                </p>
-                <div class="about-details">
-                    <p><strong>Name:</strong> Your Name</p>
-                    <p><strong>Education:</strong> B.Tech, Computer Science (3rd Year)</p>
-                    <p><strong>Location:</strong> Your City</p>
-                    <p><strong>Interests:</strong> Web Development, UI/UX Design, Open Source</p>
-                </div>
-            </div>
-            <div class="about-image" data-aos="fade-left">
-                <img src="images/about-me.jpg" alt="About Me Photo" />
-            </div>
-        </div>
-    </section>
-    <div class="section-divider"></div>
-    <!-- Portfolio Section -->
-    <section id="portfolio" class="portfolio">
-        <h2 data-aos="fade-up">My Projects</h2>
-        <div class="portfolio-container">
-            <div class="project-card" data-aos="zoom-in">
-                <img src="images/project1.jpg" alt="Project 1">
-                <div class="project-info">
-                    <h3>Portfolio Website</h3>
-                    <p>Personal responsive portfolio with dark mode, animations, and cool UI.</p>
-                </div>
-            </div>
-
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
-                <img src="images/project2.jpg" alt="Project 2">
-                <div class="project-info">
-                    <h3>E-commerce App</h3>
-                    <p>Frontend of an online shopping website using React and Firebase.</p>
-                </div>
-            </div>
-
-            <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
-                <img src="images/project3.jpg" alt="Project 3">
-                <div class="project-info">
-                    <h3>Weather App</h3>
-                    <p>Real-time weather data using OpenWeather API and JS animations.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <div class="section-divider"></div>
-    <!-- Education Section -->
-    <section id="education" class="education">
-        <h2 data-aos="fade-up">Education</h2>
-        <div class="education-container">
-            <div class="edu-card" data-aos="fade-right">
-                <h3>B.Tech in Computer Science</h3>
-                <p><strong>College:</strong> Your Engineering College</p>
-                <p><strong>Duration:</strong> 2021 - 2025</p>
-                <p><strong>CGPA:</strong> 8.5 / 10</p>
-            </div>
-
-            <div class="edu-card" data-aos="fade-left">
-                <h3>Intermediate (12th)</h3>
-                <p><strong>School:</strong> Your School Name</p>
-                <p><strong>Year:</strong> 2019 - 2021</p>
-                <p><strong>Percentage:</strong> 92%</p>
-            </div>
-
-            <div class="edu-card" data-aos="fade-up">
-                <h3>High School (10th)</h3>
-                <p><strong>School:</strong> Your School Name</p>
-                <p><strong>Year:</strong> 2017 - 2019</p>
-                <p><strong>Percentage:</strong> 90</p>
-            </div>
-        </div>
-    </section>
-    <div class="section-divider"></div>
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements">
-        <h2 data-aos="fade-up">Achievements</h2>
-        <div class="achievement-list">
-            <div class="achievement-item" data-aos="flip-left">
-                🏆 Secured 1st place in Hackathon 2023 - Built a farm-tech web app.
-            </div>
-            <div class="achievement-item" data-aos="flip-left" data-aos-delay="100">
-                🌟 Completed 200+ DSA problems on LeetCode & GFG.
-            </div>
-            <div class="achievement-item" data-aos="flip-left" data-aos-delay="200">
-                💻 Built a full-stack MERN E-commerce app with user authentication.
-            </div>
-            <div class="achievement-item" data-aos="flip-left" data-aos-delay="300">
-                🎓 Google Cloud Facilitator & completed 30+ quests on Qwiklabs.
-            </div>
-        </div>
-    </section>
-    <div class="section-divider"></div>
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <h2 data-aos="fade-up">Contact Me</h2>
-        <form class="contact-form" data-aos="fade-up" data-aos-delay="100">
-            <div class="input-group">
-                <input type="text" placeholder="Your Name" required />
-                <input type="email" placeholder="Your Email" required />
-            </div>
-            <textarea placeholder="Your Message" rows="5" required></textarea>
-            <button type="submit" class="submit-btn">Send Message</button>
-            <form action="https://formsubmit.co/your@email.com" method="POST">
-                <!-- Keep the form fields same as above -->
-            </form>
-
-        </form>
-    </section>
-    <div class="section-divider"></div>
-    <!-- Footer Section -->
-    <footer class="footer" data-aos="fade-up">
-        <div class="footer-content">
-            <h3>Let's Connect</h3>
-            <p>Feel free to reach out for collaborations or just a friendly chat!</p>
-
-            <div class="social-icons">
-                <a href="https://github.com/yourusername" target="_blank"><i
-                        class="fab fa-github">divyank123@github</i></a>
-                <a href="https://linkedin.com/in/yourusername" target="_blank"><i
-                        class="fab fa-linkedin">divyank369@linkedin</i></a>
-                <a href="mailto:your@email.com"><i class="fas fa-envelope">divyanksingh348@gmail.com</i></a>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <p>© 2025 Your Name. All rights reserved.</p>
-        </div>
-    </footer>
-
-
-
-
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="wrap bar">
+<a href="#top" class="brand">PORTFOLIO</a>
+<nav aria-label="Main navigation"><a href="#top">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#credentials">Certifications</a><a href="#contact">Contact</a><button class="theme-toggle" type="button" aria-label="Switch to light mode" hidden>☾</button></nav>
+</div></header>
+<main id="main">
+<section class="wrap hero" aria-labelledby="name">
+<div>
+<h1 id="name">Hi There!<span>I am Divyank</span></h1>
+<p class="role">Full-stack &amp; AI application developer</p>
+<p class="lede">I build web apps with React, Node.js, and MongoDB, and integrate LLMs into features people can use.</p>
+<div class="actions"><a class="button primary" href="#contact">Contact Me</a><a class="button" href="#projects">View Projects</a></div>
+<div class="hero-links"><a href="https://github.com/divyank369">GitHub</a><a href="https://www.linkedin.com/in/divyanksingh001/">LinkedIn</a><span>Mumbai, India</span></div>
+</div>
+<figure class="hero-photo"><img src="hero.jpg" width="3028" height="4037" alt="Divyank Singh in a white shirt and tie" fetchpriority="high"></figure>
+</section>
+<section id="about" class="section alt"><div class="wrap about">
+<figure class="about-photo"><img src="profile.jpg" width="960" height="1280" alt="Portrait of Divyank Singh" loading="lazy"></figure>
+<div class="about-copy"><p class="kicker">Who am I?</p><h2>I’m Divyank Singh, a full-stack developer based in Mumbai.</h2><p>I graduated in Computer Science and Engineering from AKTU in 2026. My projects cover AI chat, travel listings, and financial dashboards. I’ve also worked on responsive web interfaces and mobile app designs during internships.</p></div>
+</div></section>
+<section id="projects" class="section"><div class="wrap"><div class="section-head"><h2>Selected projects</h2></div><div class="projects-grid">
+<article class="project"><div class="project-art" aria-hidden="true"><span>SigmaGPT</span></div><div class="project-body"><h3>SigmaGPT</h3><p>A full-stack AI chat app with streamed answers, web search, and retrieval from documents and user knowledge sources.</p><ul class="tags"><li>React</li><li>Express</li><li>MongoDB</li><li>LangGraph</li><li>Groq / OpenAI</li></ul><div class="actions project-actions"><a class="button primary" href="https://sigmagpt-web-du8i.onrender.com">Live demo</a><a class="button" href="https://github.com/divyank369/SigmaGPT">Source code</a></div><details><summary>How it works</summary><ul><li>Streams replies with server-sent events (SSE).</li><li>Supports PDF parsing, code execution, and image understanding and generation.</li><li>Uses Google Sign-In, guest access, JWTs in HTTP-only cookies, bcrypt for password hashing, and GridFS for file storage.</li></ul></details></div></article>
+<article class="project"><div class="project-art" aria-hidden="true"><span>Wanderlust</span></div><div class="project-body"><h3>Wanderlust</h3><p>A travel listing platform with location maps, image uploads, and account sessions.</p><ul class="tags"><li>Node.js</li><li>Express</li><li>EJS</li><li>MongoDB</li><li>Passport.js</li></ul><div class="actions project-actions"><a class="button primary" href="https://wanderlust-a28k.onrender.com">Live demo</a><a class="button" href="https://github.com/divyank369/Wanderlust">Source code</a></div><details><summary>How it works</summary><ul><li>Organizes routes, views, and data models using MVC.</li><li>Uses Passport.js for sessions, Joi for input validation, and Cloudinary for listing images.</li><li>Displays locations with MapTiler and MapLibre.</li></ul></details></div></article>
+<article class="project"><div class="project-art" aria-hidden="true"><span>StockBroker</span></div><div class="project-body">
+<h3>StockBroker</h3><p>A brokerage-style demo with a landing site and a separate dashboard for holdings, positions, orders, and charts.</p>
+<ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Yahoo Finance</li></ul>
+<div class="actions"><a class="button" href="https://github.com/divyank369/StockBroker-">Source code</a></div>
+<details><summary>How it works</summary><ul><li>Looks up Indian market quotes with Yahoo Finance.</li><li>Seeds new accounts with sample holdings and positions.</li><li>Stores simulated order requests in MongoDB.</li></ul></details>
+</div></article>
+<article class="project"><div class="project-art" aria-hidden="true"><span>CryptoPulse</span></div><div class="project-body">
+<h3>CryptoPulse</h3><p>A cryptocurrency tracker with a searchable market overview, coin pages, a portfolio view, and a seven-day Bitcoin price chart.</p>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<div class="actions"><a class="button primary" href="https://crptopulse348.netlify.app/">Live demo</a><a class="button" href="https://github.com/divyank369/CryptoPulse">Source code</a></div>
+<details><summary>Explore the features</summary><ul><li>Browse market data and open individual coin pages.</li><li>Use the dedicated portfolio and learning pages, with light and dark display modes.</li></ul></details>
+</div></article>
+</div></div></section>
+<section class="section alt" id="skills"><div class="wrap"><div class="section-head"><h2>My Skills</h2></div><div class="skill-grid">
+<div class="group"><h3>Frontend</h3><ul class="tags"><li>JavaScript</li><li>React</li><li>Tailwind CSS</li><li>Bootstrap</li><li>EJS</li></ul></div>
+<div class="group"><h3>Backend &amp; data</h3><ul class="tags"><li>Node.js</li><li>Express</li><li>REST APIs</li><li>MongoDB</li><li>Mongoose</li><li>MySQL</li><li>JWT</li><li>Passport.js</li></ul></div>
+<div class="group"><h3>AI integrations</h3><ul class="tags"><li>LangGraph</li><li>LangChain</li><li>Groq API</li><li>OpenAI API</li></ul></div>
+<div class="group"><h3>Languages &amp; tools</h3><ul class="tags"><li>Java</li><li>Python</li><li>C</li><li>C++</li><li>Git</li><li>Postman</li><li>Render</li></ul></div>
+</div></div></section>
+<section id="experience" class="section"><div class="wrap"><div class="section-head"><h2>Experience</h2></div><div class="experience-grid">
+<div class="experience-card"><div><strong>Frontend Developer Intern</strong><p>Alfido Tech</p><p class="meta">Jul–Aug 2025</p><p class="work-description">Built responsive components, integrated third-party APIs, and visualized data with Chart.js.</p></div><a href="#alfido-credential">View certificate</a></div>
+<div class="experience-card"><div><strong>UI/UX Design Intern</strong><p>InternCourse</p><p class="meta">Dec 2024–Mar 2025</p><p class="work-description">Designed mobile user flows and wireframes for Krishnonnati, an agricultural marketplace.</p></div><a href="#interncourse-credential">View certificate</a></div>
+</div></div></section>
+<section id="education" class="section alt"><div class="wrap"><div class="section-head"><h2>Education</h2></div><div class="education-box"><h3>B.Tech in Computer Science &amp; Engineering</h3><p>School of Management Sciences, Lucknow · AKTU</p><p class="meta">2022–2026 · CGPA 8.04/10</p></div></div></section>
+<section id="credentials" class="section"><div class="wrap"><div class="section-head"><h2>Certifications</h2></div><div class="credential-grid">
+<div class="credential"><div><strong>Agentic AI Certified Foundations Associate</strong><p>Oracle</p></div><a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=782157887E73F0704F6D5D61960193B552E3B5DCAF2D93BBF1DDCFD92F5572BD" target="_blank" rel="noopener noreferrer" aria-label="View Agentic AI Foundations credential (opens in a new tab)">View credential</a></div>
+<div class="credential"><div><strong>Delta · Full Stack Web Development</strong><p>Apna College</p></div><a href="https://drive.google.com/file/d/1_1lNPBVPVPP2uCuT8SCUpQ-ve30WrRqg/view" target="_blank" rel="noopener noreferrer" aria-label="View Delta · Full Stack Web Development credential (opens in a new tab)">View credential</a></div>
+<div class="credential"><div><strong>Google Cloud Certificate</strong></div><a href="https://drive.google.com/file/d/1Yx1aTUI5wWXQESKR0gmY7Qfjy4QnQ1Fr/view" target="_blank" rel="noopener noreferrer" aria-label="View Google Cloud Certificate credential (opens in a new tab)">View credential</a></div>
+<div class="credential"><div><strong>Data Structures and Algorithms in Java</strong><p>Logic Pro Infosystem</p></div><a href="https://drive.google.com/file/d/1Xknz9EnGADZaDHxFVdFFFmxNjgyyF6gQ/view" target="_blank" rel="noopener noreferrer" aria-label="View Data Structures and Algorithms in Java credential (opens in a new tab)">View credential</a></div>
+<div class="credential"><div><strong>C / C++</strong><p>IIT Bombay</p></div></div>
+<div class="credential" id="alfido-credential"><div><strong>Frontend Development Internship</strong><p>Alfido Tech</p></div><a href="https://drive.google.com/file/d/1-NNfRvUVU49FF8PMjAPfdKX5YWW2xXCn/view" target="_blank" rel="noopener noreferrer" aria-label="View Frontend Development Internship credential (opens in a new tab)">View credential</a></div>
+<div class="credential" id="interncourse-credential"><div><strong>UI/UX Design Internship</strong><p>InternCourse</p></div><a href="https://drive.google.com/file/d/1WbQ25dfgE9q4tUpPcHUpkggIqBY6g1LU/view" target="_blank" rel="noopener noreferrer" aria-label="View UI/UX Design Internship credential (opens in a new tab)">View credential</a></div>
+</div></div></section>
+</main>
+<footer class="footer section" id="contact"><div class="wrap foot-grid"><div><h3>Contact</h3><p>Divyank Singh · Mumbai, India</p></div><nav aria-label="Contact links"><a href="mailto:divyanksingh348@gmail.com">Email</a><a href="https://www.linkedin.com/in/divyanksingh001/">LinkedIn</a><a href="https://github.com/divyank369">GitHub</a><a href="#top">Back to top</a></nav></div></footer>
 </body>
-
 </html>
